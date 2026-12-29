@@ -8,7 +8,19 @@ Supply the exact unit or assembled draft, its purpose, audience, preceding appro
 
 For sequential paragraph work, provide only the context needed to judge the passage and its transition. For final review, provide the full draft. Do not ask a reviewer to assess an article they have not actually read.
 
-If relevant skills are available, tell the reviewer to read and apply the actual skill instructions. For example, a human-writing skill may help identify repetitive rhythms and inflated prose; a technical writing skill may help with explanations; a document-coauthoring skill may help test how a fresh reader understands the text. Do not require a particular vendor, model, or third-party skill.
+## Recommended reviewer resources
+
+The following upstream skills and guides complement the coauthoring loop. They are credited references, not bundled dependencies. Select what materially helps the task; use the embedded reviewer prompts if the resources are not available.
+
+| Resource | Review role | Apply to |
+|---|---|---|
+| [Humanizer (blader/humanizer)](https://github.com/blader/humanizer/blob/main/SKILL.md) | Writing | Identify formulaic phrasing, unnatural rhythm, and inflated language while protecting meaning and useful author-specific details. |
+| [Clarity (Addy Osmani)](https://github.com/addyosmani/clarity/blob/main/SKILL.md) | Writing and clarity | Check substance, author perspective, evidence and reader usefulness; preserve good prose rather than editing merely to remove a pattern. |
+| [Google Technical Writing One: Clear sentences](https://developers.google.com/tech-writing/one/clear-sentences) and [Words](https://developers.google.com/tech-writing/one/words) | Clarity and editorial | Precision, concrete vocabulary, consistent terminology, clear references and sentence-level comprehension. These are published guides, not installable agent skills. |
+| [Cloudflare Prose](https://github.com/cloudflare/computer/blob/main/.agents/skills/prose/SKILL.md) | Editorial | Readability, specificity, structure and proportion for a technical audience. Apply its general prose guidance; repository-specific rules do not automatically apply to other projects. |
+| [Anthropic Doc Coauthoring](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md) | Coordinator and reader | Establish the brief, refine the document progressively, and use its reader-testing stage to identify missing context and confusing transitions. |
+
+Load the selected instructions from the installed skill or official source before the relevant review. Tell reviewers to apply only the guidance pertinent to the task and report the resource name and version/commit when available. Do not install or run third-party tooling automatically. If an optional resource conflicts with the author's brief or the review role, preserve the agreed facts, scope and workflow; do not let a rewriting skill bypass the author decision or edit files directly. When access is unavailable, disclose the fallback and use the briefs below.
 
 ## Stage 1: writing and clarity reviewers
 
