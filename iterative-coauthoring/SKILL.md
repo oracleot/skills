@@ -39,7 +39,7 @@ If the author wants to pause, read approved sections together, or revisit an ear
 
 ## Review honestly
 
-Use available writing, clarity, or document-coauthoring skills when they materially improve the review. Inspect their actual instructions and give each reviewer the appropriate skill, passage, brief, and evidence. Do not claim a skill was loaded simply because its name was mentioned. The accompanying reviewer briefs are sufficient when optional skills are unavailable.
+Use the [reviewer resource mapping](references/reviewer-briefs.md#recommended-reviewer-resources) to select relevant guidance: Humanizer and Clarity for human-writing edits, Google Technical Writing One for sentence clarity, Cloudflare Prose for editorial judgment, and Anthropic Doc Coauthoring (reader-testing stage) for reader review. Inspect the actual instructions; give each reviewer the relevant skill or guide, passage, brief, and evidence. Report which resources were actually loaded, including their version or source revision when known. Never claim a skill was used solely because its name appeared in a prompt. These resources are optional; do not install them automatically or assume they are available. The accompanying reviewer briefs provide a fallback.
 
 Use separate reviewer agents where supported and authorized. On a single-agent runtime, perform distinct passes against the same criteria and say they were self-reviews; do not pretend to have independent agents or human reviewers. Human-writing reviewers are AI agents reviewing prose for naturalness and clarity, not human reviewers.
 
