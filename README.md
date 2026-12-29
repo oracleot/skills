@@ -13,6 +13,7 @@ This repository contains essential skills for day-to-day tasks, including learni
 | Skill | Description |
 |---|---|
 | [adaptive-tutor](./adaptive-tutor/) | Elite Adaptive Tutor AI designed to teach ANY concept effectively through a structured teaching loop. |
+| [iterative-coauthoring](./iterative-coauthoring/) | Coauthor substantial writing through distinct drafts, targeted human-writing edits, independent editorial and reader feedback, and author approval. |
 | [present-demo](./present-demo/) | Generate polished Electron live product demos with synchronized audience and presenter experiences. |
 | [remotion-remocn-video](./remotion-remocn-video/) | Build production-grade programmatic videos with Remotion v4 and remocn components. Covers project setup, scene composition, animation choreography, visual design, and ad narrative structures. |
 
@@ -36,6 +37,9 @@ This repository focuses on skills that address common failure modes in AI-assist
 ### Learning & Teaching
 - **Adaptive Tutor** - Teach any concept effectively through assessment, explanation, Socratic questioning, testing, feedback, adaptation, and reinforcement
 
+### Writing & Editorial Review
+- **Iterative Coauthoring** - Develop a coherent article or essay through staged drafting, author decisions, and a final whole-piece review, with lighter modes for shorter work.
+
 ### Video Production
 - **Remotion** - Create programmatic videos with Remotion v4 and remocn components
 
@@ -54,6 +58,7 @@ Or install a single skill:
 
 ```bash
 npx skills add oracleot/skills/adaptive-tutor
+npx skills add oracleot/skills --skill iterative-coauthoring
 npx skills add oracleot/skills/present-demo
 npx skills add oracleot/skills/remotion-remocn-video
 ```
@@ -65,11 +70,13 @@ If you prefer to install manually, copy the skill folder into your agent's skill
 ```bash
 # OpenCode
 cp -r adaptive-tutor/ ~/.agents/skills/
+cp -r iterative-coauthoring/ ~/.agents/skills/
 cp -r present-demo/ ~/.agents/skills/
 cp -r remotion-remocn-video/ ~/.agents/skills/
 
 # Claude Code
 cp -r adaptive-tutor/ ~/.claude/skills/
+cp -r iterative-coauthoring/ ~/.claude/skills/
 cp -r present-demo/ ~/.claude/skills/
 cp -r remotion-remocn-video/ ~/.claude/skills/
 
